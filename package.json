@@ -1,8 +1,1 @@
-{
-  "name": "sadactyl",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "start": "npx --yes serve . -l 3000"
-  }
-}
+{"name":"sadactyl","version":"1.0.0","private":true,"description":"SADACTYL - Pterodactyl panel theme with fully working standalone backend","scripts":{"start":"node server.js","package":"node scripts/package.js"},"engines":{"node":">=18"}}
