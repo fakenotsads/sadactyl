@@ -1,0 +1,22 @@
+{
+  "name": "SADACTYL Demo",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "SADACTYL Demo",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm install -g serve || true",
+  "postStartCommand": "nohup npx --yes serve . -l 3000 > /tmp/sadactyl.log 2>&1 &",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    }
+  }
+}

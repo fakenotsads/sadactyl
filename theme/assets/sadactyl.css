@@ -1,0 +1,3 @@
+:root{--sad-accent:#3b82f6;--sad-bg:#0a0f1e;--sad-card:#111827;--sad-text:#e5e7eb;--sad-radius:14px}
+body{background:var(--sad-bg);color:var(--sad-text)}
+a{color:var(--sad-accent)} button,.btn{border-radius:var(--sad-radius)}

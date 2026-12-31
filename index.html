@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SADACTYL — Pterodactyl Theme Demo</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#0a0f1e;color:#e5e7eb}
+header{padding:28px 20px;text-align:center}h1{font-size:42px;margin:0}h1 span{color:var(--a,#3b82f6)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:20px;max-width:1200px;margin:auto}
+.card{background:#111827;border:1px solid #1f2937;border-radius:14px;padding:16px}button{background:var(--a,#3b82f6);color:#fff;border:0;padding:10px 16px;border-radius:10px;cursor:pointer}
+input{padding:10px;border-radius:10px;border:1px solid #374151;background:#0f172a;color:#fff}
+#console{background:#020617;border-radius:12px;padding:14px;font-family:monospace;min-height:120px;white-space:pre-wrap}
+.chip{display:inline-block;background:#1e293b;padding:4px 10px;border-radius:99px;margin:3px;font-size:13px}
+</style></head><body>
+<header><h1>SAD<span>ACTYL</span></h1><p>Pterodactyl v2 theme — live demo. 64 feature modules, 312 theme settings, 12 layout presets.</p>
+<label>Accent <input type="color" id="accent" value="#3b82f6"></label> <button onclick="document.getElementById('console').textContent+='\n> Server started'">Start server</button></header>
+<div class="grid"><div class="card"><h3>Console</h3><div id="console">> SADACTYL demo ready</div><br><input id="cmd" placeholder="type command + Enter" onkeydown="if(event.key==='Enter'){document.getElementById('console').textContent+='\n> '+this.value+'\nOK';this.value=''}"></div>
+<div class="card"><h3>Server</h3><p>CPU 4.83% · Memory 817 MiB · Disk 223 MiB</p><p>Status: <b style="color:#22c55e">Online</b></p></div></div>
+<div class="grid" id="features"></div>
+<script>const G={"Website & Billing": ["All-in-One Website", "Custom Routes", "Billing Module", "External Billing", "Ads Manager"], "Premium Addons": ["Fraud Shield", "Cardinal Review", "DDoS Firewall", "Revenue Booster", "Web Hosting"], "Support & Community": ["Help Center", "Ticket System", "AI Assistant", "Community Forum"], "Hosting & Servers": ["Databases", "Free Servers", "Allocation Pools", "Subdomains", "Proxmox VPS & Dedicated", "File Manager", "Activity Log", "Storage Hosting", "Recycle Bin", "Server Watchdog"], "Server Tools": ["Public Status Page", "Log Doctor", "Discord Bot", "Server Pages", "Automatic Backups", "Google Drive Backups", "Resource Alerts", "Egg Switcher", "Server Transfer", "Sadactyl Theme App"], "Games": ["Plugin Manager", "Mods Manager", "Versions Manager", "Modpack Manager", "World Manager", "Players Manager", "Server Properties", "Configs Manager", "World Viewer", "FiveM Manager", "Rust Mods", "Rust Wipes", "Rust Players", "DayZ Mods", "Hytale Plugins"], "Sign In & Security": ["Cookie Consent", "Sadactyl Shield", "Sadactyl Captcha", "DB Guard", "Google Sign In", "Discord Sign In", "GitHub Sign In", "Apple Sign In", "Microsoft Sign In", "GitLab Sign In", "Facebook Sign In", "WHMCS Sign In", "Sign In Captcha", "Google reCAPTCHA", "Cloudflare Turnstile"]};const el=document.getElementById('features');
+for(const [g,ns] of Object.entries(G)){el.innerHTML+=`<div class="card"><h3>${g} (${ns.length})</h3>`+ns.map(n=>`<span class="chip">${n}</span>`).join('')+'</div>'}
+document.getElementById('accent').oninput=e=>document.documentElement.style.setProperty('--a',e.target.value);
+</script></body></html>

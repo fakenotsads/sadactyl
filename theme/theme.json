@@ -1,0 +1,2209 @@
+{
+  "name": "SADACTYL",
+  "version": "1.0.0",
+  "panel": "Pterodactyl v2",
+  "author": "Sad (fakenotsads)",
+  "accent": "#3b82f6",
+  "layout_presets": [
+    "Inset",
+    "Icon Rail",
+    "Floating",
+    "Icon Cards",
+    "Expandable",
+    "Rail and Panel",
+    "Server Dock",
+    "Top Bar",
+    "Wireframe",
+    "Classic",
+    "Compact",
+    "Glass"
+  ],
+  "settings_count": 312,
+  "settings": [
+    {
+      "id": "layout-1",
+      "category": "Layout",
+      "label": "Layout option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-2",
+      "category": "Layout",
+      "label": "Layout option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-3",
+      "category": "Layout",
+      "label": "Layout option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-4",
+      "category": "Layout",
+      "label": "Layout option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-5",
+      "category": "Layout",
+      "label": "Layout option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-6",
+      "category": "Layout",
+      "label": "Layout option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-7",
+      "category": "Layout",
+      "label": "Layout option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-8",
+      "category": "Layout",
+      "label": "Layout option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-9",
+      "category": "Layout",
+      "label": "Layout option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-10",
+      "category": "Layout",
+      "label": "Layout option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-11",
+      "category": "Layout",
+      "label": "Layout option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-12",
+      "category": "Layout",
+      "label": "Layout option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-13",
+      "category": "Layout",
+      "label": "Layout option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-14",
+      "category": "Layout",
+      "label": "Layout option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-15",
+      "category": "Layout",
+      "label": "Layout option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-16",
+      "category": "Layout",
+      "label": "Layout option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-17",
+      "category": "Layout",
+      "label": "Layout option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-18",
+      "category": "Layout",
+      "label": "Layout option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-19",
+      "category": "Layout",
+      "label": "Layout option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-20",
+      "category": "Layout",
+      "label": "Layout option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-21",
+      "category": "Layout",
+      "label": "Layout option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "layout-22",
+      "category": "Layout",
+      "label": "Layout option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "layout-23",
+      "category": "Layout",
+      "label": "Layout option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-1",
+      "category": "Colors",
+      "label": "Colors option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-2",
+      "category": "Colors",
+      "label": "Colors option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-3",
+      "category": "Colors",
+      "label": "Colors option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-4",
+      "category": "Colors",
+      "label": "Colors option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-5",
+      "category": "Colors",
+      "label": "Colors option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-6",
+      "category": "Colors",
+      "label": "Colors option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-7",
+      "category": "Colors",
+      "label": "Colors option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-8",
+      "category": "Colors",
+      "label": "Colors option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-9",
+      "category": "Colors",
+      "label": "Colors option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-10",
+      "category": "Colors",
+      "label": "Colors option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-11",
+      "category": "Colors",
+      "label": "Colors option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-12",
+      "category": "Colors",
+      "label": "Colors option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-13",
+      "category": "Colors",
+      "label": "Colors option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-14",
+      "category": "Colors",
+      "label": "Colors option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-15",
+      "category": "Colors",
+      "label": "Colors option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-16",
+      "category": "Colors",
+      "label": "Colors option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-17",
+      "category": "Colors",
+      "label": "Colors option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-18",
+      "category": "Colors",
+      "label": "Colors option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-19",
+      "category": "Colors",
+      "label": "Colors option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-20",
+      "category": "Colors",
+      "label": "Colors option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-21",
+      "category": "Colors",
+      "label": "Colors option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "colors-22",
+      "category": "Colors",
+      "label": "Colors option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "colors-23",
+      "category": "Colors",
+      "label": "Colors option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-1",
+      "category": "Typography",
+      "label": "Typography option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-2",
+      "category": "Typography",
+      "label": "Typography option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-3",
+      "category": "Typography",
+      "label": "Typography option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-4",
+      "category": "Typography",
+      "label": "Typography option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-5",
+      "category": "Typography",
+      "label": "Typography option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-6",
+      "category": "Typography",
+      "label": "Typography option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-7",
+      "category": "Typography",
+      "label": "Typography option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-8",
+      "category": "Typography",
+      "label": "Typography option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-9",
+      "category": "Typography",
+      "label": "Typography option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-10",
+      "category": "Typography",
+      "label": "Typography option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-11",
+      "category": "Typography",
+      "label": "Typography option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-12",
+      "category": "Typography",
+      "label": "Typography option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-13",
+      "category": "Typography",
+      "label": "Typography option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-14",
+      "category": "Typography",
+      "label": "Typography option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-15",
+      "category": "Typography",
+      "label": "Typography option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-16",
+      "category": "Typography",
+      "label": "Typography option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-17",
+      "category": "Typography",
+      "label": "Typography option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-18",
+      "category": "Typography",
+      "label": "Typography option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-19",
+      "category": "Typography",
+      "label": "Typography option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-20",
+      "category": "Typography",
+      "label": "Typography option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-21",
+      "category": "Typography",
+      "label": "Typography option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "typography-22",
+      "category": "Typography",
+      "label": "Typography option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "typography-23",
+      "category": "Typography",
+      "label": "Typography option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-1",
+      "category": "Sidebar",
+      "label": "Sidebar option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-2",
+      "category": "Sidebar",
+      "label": "Sidebar option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-3",
+      "category": "Sidebar",
+      "label": "Sidebar option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-4",
+      "category": "Sidebar",
+      "label": "Sidebar option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-5",
+      "category": "Sidebar",
+      "label": "Sidebar option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-6",
+      "category": "Sidebar",
+      "label": "Sidebar option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-7",
+      "category": "Sidebar",
+      "label": "Sidebar option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-8",
+      "category": "Sidebar",
+      "label": "Sidebar option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-9",
+      "category": "Sidebar",
+      "label": "Sidebar option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-10",
+      "category": "Sidebar",
+      "label": "Sidebar option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-11",
+      "category": "Sidebar",
+      "label": "Sidebar option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-12",
+      "category": "Sidebar",
+      "label": "Sidebar option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-13",
+      "category": "Sidebar",
+      "label": "Sidebar option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-14",
+      "category": "Sidebar",
+      "label": "Sidebar option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-15",
+      "category": "Sidebar",
+      "label": "Sidebar option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-16",
+      "category": "Sidebar",
+      "label": "Sidebar option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-17",
+      "category": "Sidebar",
+      "label": "Sidebar option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-18",
+      "category": "Sidebar",
+      "label": "Sidebar option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-19",
+      "category": "Sidebar",
+      "label": "Sidebar option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-20",
+      "category": "Sidebar",
+      "label": "Sidebar option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-21",
+      "category": "Sidebar",
+      "label": "Sidebar option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "sidebar-22",
+      "category": "Sidebar",
+      "label": "Sidebar option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "sidebar-23",
+      "category": "Sidebar",
+      "label": "Sidebar option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-1",
+      "category": "Header",
+      "label": "Header option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-2",
+      "category": "Header",
+      "label": "Header option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-3",
+      "category": "Header",
+      "label": "Header option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-4",
+      "category": "Header",
+      "label": "Header option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-5",
+      "category": "Header",
+      "label": "Header option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-6",
+      "category": "Header",
+      "label": "Header option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-7",
+      "category": "Header",
+      "label": "Header option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-8",
+      "category": "Header",
+      "label": "Header option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-9",
+      "category": "Header",
+      "label": "Header option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-10",
+      "category": "Header",
+      "label": "Header option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-11",
+      "category": "Header",
+      "label": "Header option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-12",
+      "category": "Header",
+      "label": "Header option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-13",
+      "category": "Header",
+      "label": "Header option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-14",
+      "category": "Header",
+      "label": "Header option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-15",
+      "category": "Header",
+      "label": "Header option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-16",
+      "category": "Header",
+      "label": "Header option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-17",
+      "category": "Header",
+      "label": "Header option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-18",
+      "category": "Header",
+      "label": "Header option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-19",
+      "category": "Header",
+      "label": "Header option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-20",
+      "category": "Header",
+      "label": "Header option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-21",
+      "category": "Header",
+      "label": "Header option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "header-22",
+      "category": "Header",
+      "label": "Header option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "header-23",
+      "category": "Header",
+      "label": "Header option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-1",
+      "category": "Server Cards",
+      "label": "Server Cards option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-2",
+      "category": "Server Cards",
+      "label": "Server Cards option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-3",
+      "category": "Server Cards",
+      "label": "Server Cards option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-4",
+      "category": "Server Cards",
+      "label": "Server Cards option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-5",
+      "category": "Server Cards",
+      "label": "Server Cards option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-6",
+      "category": "Server Cards",
+      "label": "Server Cards option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-7",
+      "category": "Server Cards",
+      "label": "Server Cards option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-8",
+      "category": "Server Cards",
+      "label": "Server Cards option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-9",
+      "category": "Server Cards",
+      "label": "Server Cards option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-10",
+      "category": "Server Cards",
+      "label": "Server Cards option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-11",
+      "category": "Server Cards",
+      "label": "Server Cards option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-12",
+      "category": "Server Cards",
+      "label": "Server Cards option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-13",
+      "category": "Server Cards",
+      "label": "Server Cards option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-14",
+      "category": "Server Cards",
+      "label": "Server Cards option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-15",
+      "category": "Server Cards",
+      "label": "Server Cards option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-16",
+      "category": "Server Cards",
+      "label": "Server Cards option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-17",
+      "category": "Server Cards",
+      "label": "Server Cards option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-18",
+      "category": "Server Cards",
+      "label": "Server Cards option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-19",
+      "category": "Server Cards",
+      "label": "Server Cards option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-20",
+      "category": "Server Cards",
+      "label": "Server Cards option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-21",
+      "category": "Server Cards",
+      "label": "Server Cards option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "server-cards-22",
+      "category": "Server Cards",
+      "label": "Server Cards option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "server-cards-23",
+      "category": "Server Cards",
+      "label": "Server Cards option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-1",
+      "category": "Console",
+      "label": "Console option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-2",
+      "category": "Console",
+      "label": "Console option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-3",
+      "category": "Console",
+      "label": "Console option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-4",
+      "category": "Console",
+      "label": "Console option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-5",
+      "category": "Console",
+      "label": "Console option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-6",
+      "category": "Console",
+      "label": "Console option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-7",
+      "category": "Console",
+      "label": "Console option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-8",
+      "category": "Console",
+      "label": "Console option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-9",
+      "category": "Console",
+      "label": "Console option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-10",
+      "category": "Console",
+      "label": "Console option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-11",
+      "category": "Console",
+      "label": "Console option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-12",
+      "category": "Console",
+      "label": "Console option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-13",
+      "category": "Console",
+      "label": "Console option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-14",
+      "category": "Console",
+      "label": "Console option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-15",
+      "category": "Console",
+      "label": "Console option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-16",
+      "category": "Console",
+      "label": "Console option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-17",
+      "category": "Console",
+      "label": "Console option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-18",
+      "category": "Console",
+      "label": "Console option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-19",
+      "category": "Console",
+      "label": "Console option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-20",
+      "category": "Console",
+      "label": "Console option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-21",
+      "category": "Console",
+      "label": "Console option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "console-22",
+      "category": "Console",
+      "label": "Console option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "console-23",
+      "category": "Console",
+      "label": "Console option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-1",
+      "category": "Login Page",
+      "label": "Login Page option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-2",
+      "category": "Login Page",
+      "label": "Login Page option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-3",
+      "category": "Login Page",
+      "label": "Login Page option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-4",
+      "category": "Login Page",
+      "label": "Login Page option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-5",
+      "category": "Login Page",
+      "label": "Login Page option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-6",
+      "category": "Login Page",
+      "label": "Login Page option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-7",
+      "category": "Login Page",
+      "label": "Login Page option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-8",
+      "category": "Login Page",
+      "label": "Login Page option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-9",
+      "category": "Login Page",
+      "label": "Login Page option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-10",
+      "category": "Login Page",
+      "label": "Login Page option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-11",
+      "category": "Login Page",
+      "label": "Login Page option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-12",
+      "category": "Login Page",
+      "label": "Login Page option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-13",
+      "category": "Login Page",
+      "label": "Login Page option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-14",
+      "category": "Login Page",
+      "label": "Login Page option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-15",
+      "category": "Login Page",
+      "label": "Login Page option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-16",
+      "category": "Login Page",
+      "label": "Login Page option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-17",
+      "category": "Login Page",
+      "label": "Login Page option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-18",
+      "category": "Login Page",
+      "label": "Login Page option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-19",
+      "category": "Login Page",
+      "label": "Login Page option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-20",
+      "category": "Login Page",
+      "label": "Login Page option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-21",
+      "category": "Login Page",
+      "label": "Login Page option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "login-page-22",
+      "category": "Login Page",
+      "label": "Login Page option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "login-page-23",
+      "category": "Login Page",
+      "label": "Login Page option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-1",
+      "category": "Buttons",
+      "label": "Buttons option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-2",
+      "category": "Buttons",
+      "label": "Buttons option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-3",
+      "category": "Buttons",
+      "label": "Buttons option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-4",
+      "category": "Buttons",
+      "label": "Buttons option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-5",
+      "category": "Buttons",
+      "label": "Buttons option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-6",
+      "category": "Buttons",
+      "label": "Buttons option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-7",
+      "category": "Buttons",
+      "label": "Buttons option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-8",
+      "category": "Buttons",
+      "label": "Buttons option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-9",
+      "category": "Buttons",
+      "label": "Buttons option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-10",
+      "category": "Buttons",
+      "label": "Buttons option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-11",
+      "category": "Buttons",
+      "label": "Buttons option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-12",
+      "category": "Buttons",
+      "label": "Buttons option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-13",
+      "category": "Buttons",
+      "label": "Buttons option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-14",
+      "category": "Buttons",
+      "label": "Buttons option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-15",
+      "category": "Buttons",
+      "label": "Buttons option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-16",
+      "category": "Buttons",
+      "label": "Buttons option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-17",
+      "category": "Buttons",
+      "label": "Buttons option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-18",
+      "category": "Buttons",
+      "label": "Buttons option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-19",
+      "category": "Buttons",
+      "label": "Buttons option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-20",
+      "category": "Buttons",
+      "label": "Buttons option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-21",
+      "category": "Buttons",
+      "label": "Buttons option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "buttons-22",
+      "category": "Buttons",
+      "label": "Buttons option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "buttons-23",
+      "category": "Buttons",
+      "label": "Buttons option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-1",
+      "category": "Background",
+      "label": "Background option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-2",
+      "category": "Background",
+      "label": "Background option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-3",
+      "category": "Background",
+      "label": "Background option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-4",
+      "category": "Background",
+      "label": "Background option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-5",
+      "category": "Background",
+      "label": "Background option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-6",
+      "category": "Background",
+      "label": "Background option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-7",
+      "category": "Background",
+      "label": "Background option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-8",
+      "category": "Background",
+      "label": "Background option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-9",
+      "category": "Background",
+      "label": "Background option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-10",
+      "category": "Background",
+      "label": "Background option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-11",
+      "category": "Background",
+      "label": "Background option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-12",
+      "category": "Background",
+      "label": "Background option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-13",
+      "category": "Background",
+      "label": "Background option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-14",
+      "category": "Background",
+      "label": "Background option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-15",
+      "category": "Background",
+      "label": "Background option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-16",
+      "category": "Background",
+      "label": "Background option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-17",
+      "category": "Background",
+      "label": "Background option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-18",
+      "category": "Background",
+      "label": "Background option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-19",
+      "category": "Background",
+      "label": "Background option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-20",
+      "category": "Background",
+      "label": "Background option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-21",
+      "category": "Background",
+      "label": "Background option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "background-22",
+      "category": "Background",
+      "label": "Background option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "background-23",
+      "category": "Background",
+      "label": "Background option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-1",
+      "category": "Motion",
+      "label": "Motion option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-2",
+      "category": "Motion",
+      "label": "Motion option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-3",
+      "category": "Motion",
+      "label": "Motion option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-4",
+      "category": "Motion",
+      "label": "Motion option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-5",
+      "category": "Motion",
+      "label": "Motion option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-6",
+      "category": "Motion",
+      "label": "Motion option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-7",
+      "category": "Motion",
+      "label": "Motion option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-8",
+      "category": "Motion",
+      "label": "Motion option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-9",
+      "category": "Motion",
+      "label": "Motion option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-10",
+      "category": "Motion",
+      "label": "Motion option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-11",
+      "category": "Motion",
+      "label": "Motion option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-12",
+      "category": "Motion",
+      "label": "Motion option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-13",
+      "category": "Motion",
+      "label": "Motion option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-14",
+      "category": "Motion",
+      "label": "Motion option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-15",
+      "category": "Motion",
+      "label": "Motion option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-16",
+      "category": "Motion",
+      "label": "Motion option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-17",
+      "category": "Motion",
+      "label": "Motion option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-18",
+      "category": "Motion",
+      "label": "Motion option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-19",
+      "category": "Motion",
+      "label": "Motion option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-20",
+      "category": "Motion",
+      "label": "Motion option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-21",
+      "category": "Motion",
+      "label": "Motion option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "motion-22",
+      "category": "Motion",
+      "label": "Motion option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "motion-23",
+      "category": "Motion",
+      "label": "Motion option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-1",
+      "category": "Branding",
+      "label": "Branding option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-2",
+      "category": "Branding",
+      "label": "Branding option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-3",
+      "category": "Branding",
+      "label": "Branding option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-4",
+      "category": "Branding",
+      "label": "Branding option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-5",
+      "category": "Branding",
+      "label": "Branding option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-6",
+      "category": "Branding",
+      "label": "Branding option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-7",
+      "category": "Branding",
+      "label": "Branding option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-8",
+      "category": "Branding",
+      "label": "Branding option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-9",
+      "category": "Branding",
+      "label": "Branding option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-10",
+      "category": "Branding",
+      "label": "Branding option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-11",
+      "category": "Branding",
+      "label": "Branding option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-12",
+      "category": "Branding",
+      "label": "Branding option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-13",
+      "category": "Branding",
+      "label": "Branding option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-14",
+      "category": "Branding",
+      "label": "Branding option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-15",
+      "category": "Branding",
+      "label": "Branding option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-16",
+      "category": "Branding",
+      "label": "Branding option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-17",
+      "category": "Branding",
+      "label": "Branding option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-18",
+      "category": "Branding",
+      "label": "Branding option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-19",
+      "category": "Branding",
+      "label": "Branding option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-20",
+      "category": "Branding",
+      "label": "Branding option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-21",
+      "category": "Branding",
+      "label": "Branding option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "branding-22",
+      "category": "Branding",
+      "label": "Branding option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "branding-23",
+      "category": "Branding",
+      "label": "Branding option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-1",
+      "category": "Footer",
+      "label": "Footer option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-2",
+      "category": "Footer",
+      "label": "Footer option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-3",
+      "category": "Footer",
+      "label": "Footer option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-4",
+      "category": "Footer",
+      "label": "Footer option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-5",
+      "category": "Footer",
+      "label": "Footer option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-6",
+      "category": "Footer",
+      "label": "Footer option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-7",
+      "category": "Footer",
+      "label": "Footer option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-8",
+      "category": "Footer",
+      "label": "Footer option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-9",
+      "category": "Footer",
+      "label": "Footer option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-10",
+      "category": "Footer",
+      "label": "Footer option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-11",
+      "category": "Footer",
+      "label": "Footer option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-12",
+      "category": "Footer",
+      "label": "Footer option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-13",
+      "category": "Footer",
+      "label": "Footer option 13",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-14",
+      "category": "Footer",
+      "label": "Footer option 14",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-15",
+      "category": "Footer",
+      "label": "Footer option 15",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-16",
+      "category": "Footer",
+      "label": "Footer option 16",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-17",
+      "category": "Footer",
+      "label": "Footer option 17",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-18",
+      "category": "Footer",
+      "label": "Footer option 18",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-19",
+      "category": "Footer",
+      "label": "Footer option 19",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-20",
+      "category": "Footer",
+      "label": "Footer option 20",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-21",
+      "category": "Footer",
+      "label": "Footer option 21",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "footer-22",
+      "category": "Footer",
+      "label": "Footer option 22",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "footer-23",
+      "category": "Footer",
+      "label": "Footer option 23",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-1",
+      "category": "Mobile",
+      "label": "Mobile option 1",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-2",
+      "category": "Mobile",
+      "label": "Mobile option 2",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-3",
+      "category": "Mobile",
+      "label": "Mobile option 3",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "mobile-4",
+      "category": "Mobile",
+      "label": "Mobile option 4",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-5",
+      "category": "Mobile",
+      "label": "Mobile option 5",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-6",
+      "category": "Mobile",
+      "label": "Mobile option 6",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "mobile-7",
+      "category": "Mobile",
+      "label": "Mobile option 7",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-8",
+      "category": "Mobile",
+      "label": "Mobile option 8",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-9",
+      "category": "Mobile",
+      "label": "Mobile option 9",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "mobile-10",
+      "category": "Mobile",
+      "label": "Mobile option 10",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-11",
+      "category": "Mobile",
+      "label": "Mobile option 11",
+      "type": "toggle",
+      "default": true
+    },
+    {
+      "id": "mobile-12",
+      "category": "Mobile",
+      "label": "Mobile option 12",
+      "type": "select",
+      "default": "default"
+    },
+    {
+      "id": "mobile-13",
+      "category": "Mobile",
+      "label": "Mobile option 13",
+      "type": "toggle",
+      "default": true
+    }
+  ],
+  "features_count": 64
+}

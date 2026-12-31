@@ -1,0 +1,386 @@
+[
+  {
+    "group": "Website & Billing",
+    "name": "All-in-One Website",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Website & Billing",
+    "name": "Custom Routes",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Website & Billing",
+    "name": "Billing Module",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Website & Billing",
+    "name": "External Billing",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Website & Billing",
+    "name": "Ads Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Premium Addons",
+    "name": "Fraud Shield",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Premium Addons",
+    "name": "Cardinal Review",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Premium Addons",
+    "name": "DDoS Firewall",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Premium Addons",
+    "name": "Revenue Booster",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Premium Addons",
+    "name": "Web Hosting",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Support & Community",
+    "name": "Help Center",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Support & Community",
+    "name": "Ticket System",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Support & Community",
+    "name": "AI Assistant",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Support & Community",
+    "name": "Community Forum",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Databases",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Free Servers",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Allocation Pools",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Subdomains",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Proxmox VPS & Dedicated",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "File Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Activity Log",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Storage Hosting",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Recycle Bin",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Hosting & Servers",
+    "name": "Server Watchdog",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Public Status Page",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Log Doctor",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Discord Bot",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Server Pages",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Automatic Backups",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Google Drive Backups",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Resource Alerts",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Egg Switcher",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Server Transfer",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Server Tools",
+    "name": "Sadactyl Theme App",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Plugin Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Mods Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Versions Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Modpack Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "World Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Players Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Server Properties",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Configs Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "World Viewer",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "FiveM Manager",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Rust Mods",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Rust Wipes",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Rust Players",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "DayZ Mods",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Games",
+    "name": "Hytale Plugins",
+    "ui": true,
+    "backend_required": true
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Cookie Consent",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Sadactyl Shield",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Sadactyl Captcha",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "DB Guard",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Google Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Discord Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "GitHub Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Apple Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Microsoft Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "GitLab Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Facebook Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "WHMCS Sign In",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Sign In Captcha",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Google reCAPTCHA",
+    "ui": true,
+    "backend_required": false
+  },
+  {
+    "group": "Sign In & Security",
+    "name": "Cloudflare Turnstile",
+    "ui": true,
+    "backend_required": false
+  }
+]
